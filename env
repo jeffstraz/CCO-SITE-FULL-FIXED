@@ -1,0 +1,8 @@
+# Example environment file
+# Replace these values with your actual configuration
+
+API_URL=https://example.com/api
+DB_HOST=localhost
+DB_USER=username
+DB_PASS=password
+SECRET_KEY=change_me
